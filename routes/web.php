@@ -43,3 +43,7 @@ Route::post('/search', function(Request $request){
 
  } )->middleware('auth');
  Auth::routes();
+Route::get('test',function()
+{
+   return 'Hello ';
+});
